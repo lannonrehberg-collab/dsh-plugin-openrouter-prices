@@ -1,0 +1,4 @@
+- insert:
+    - id: openrouter-prices
+      name: 'dsh-plugin-openrouter-prices'
+      config: {}

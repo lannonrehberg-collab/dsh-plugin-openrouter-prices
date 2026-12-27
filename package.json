@@ -1,0 +1,65 @@
+{
+  "name": "dsh-plugin-openrouter-prices",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness plugin: compare OpenRouter providers by effective cost, speed, latency and live health, then pin the upstream provider.",
+  "license": "MIT",
+  "author": "lannonrehberg-collab",
+  "homepage": "https://github.com/lannonrehberg-collab/dsh-plugin-openrouter-prices#readme",
+  "bugs": {
+    "url": "https://github.com/lannonrehberg-collab/dsh-plugin-openrouter-prices/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lannonrehberg-collab/dsh-plugin-openrouter-prices.git"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "openrouter",
+    "provider-routing",
+    "prices"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "providers-catalog.json",
+    "locale/*.json",
+    "icon.svg",
+    "assets/panel-preview.png",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0"
+  }
+}

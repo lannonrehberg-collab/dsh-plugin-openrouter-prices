@@ -1,0 +1,25 @@
+# Runtime and personal files (never publish)
+state/
+switch-journal.log
+config/
+backups/
+.env
+.env.*
+node_modules/
+
+# Internal project documentation
+ДОКУМЕНТАЦИЯ.md
+ИНСТРУКЦИЯ-ДЛЯ-АГЕНТА.md
+ПРОКСИ-И-ПРОСЛОЙКА.md
+README-внутренний.md
+
+# Local preview source (the sanitized PNG is tracked)
+assets/panel-preview.html
+assets/*.html
+
+# Local scratch
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
